@@ -1,0 +1,1 @@
+Collects notes taken during meetings
