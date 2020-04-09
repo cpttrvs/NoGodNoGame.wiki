@@ -3,7 +3,7 @@
   - [2020 04 08](https://github.com/cpttrvs/NoGodNoGame/wiki/2020-04-08)
   - [2020 04 09](https://github.com/cpttrvs/NoGodNoGame/wiki/2020-04-09)
 - [Buildings](https://github.com/cpttrvs/NoGodNoGame/wiki/Buildings)
-- [Characters](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters)
+- [[Characters||Characters]]
   - [State Machine](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:State-Machine)
   - Behaviours
     - [Idle](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Idle)
