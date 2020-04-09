@@ -7,3 +7,4 @@ Description: In move behaviour, the character will:
 _predefinedPosition_: a list of predefined positions known by the character
 
 Questions:
+- rename "position" to "predefinedPosition" in the actions for clarity reason
