@@ -1,3 +1,5 @@
+Also referred to as Environment.
+
 The game is set somewhere on Gotland, Sweden. More specific detail is deemed unnecessary.<br/>
 The setting is rural.<br/>
 The setting contains a number of [[buildings|buildings]].
