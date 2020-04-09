@@ -12,5 +12,5 @@
   - [Objects](https://github.com/cpttrvs/NoGodNoGame/wiki/Objects)
   - [Player](https://github.com/cpttrvs/NoGodNoGame/wiki/Player)
   - Setting
-  - [Place](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Place)
-  - [Time](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Time)
+    - [Place](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Place)
+    - [Time](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Time)
