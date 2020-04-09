@@ -7,7 +7,7 @@
   - [State Machine](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:State-Machine)
   - Behaviours
     - [Idle](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Idle)
-    - [Move]((https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Move)
+    - [Move](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Move)
 - [Game Concepts](https://github.com/cpttrvs/NoGodNoGame/wiki/Game-Concepts)
 - [Objects](https://github.com/cpttrvs/NoGodNoGame/wiki/Objects)
 - [Player](https://github.com/cpttrvs/NoGodNoGame/wiki/Player)
