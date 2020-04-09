@@ -1,17 +1,16 @@
-- [Home](https://github.com/cpttrvs/NoGodNoGame/wiki)
-- [Meeting Notes](https://github.com/cpttrvs/NoGodNoGame/wiki/Meeting-Notes)
-  - [2020 04 08](https://github.com/cpttrvs/NoGodNoGame/wiki/2020-04-08)
-  - [2020 04 09](https://github.com/cpttrvs/NoGodNoGame/wiki/2020-04-09)
-- [Game Concepts](https://github.com/cpttrvs/NoGodNoGame/wiki/Game-Concepts)
-  - [Buildings](https://github.com/cpttrvs/NoGodNoGame/wiki/Buildings)
-  - [Characters](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters)
-    - [State Machine](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:State-Machine)
+- [[Home|Home]]
+- [[Meeting Notes|Meeting-Notes]]
+  - [[2020 04 08|2020-04-08]]
+  - [[2020 04 09|2020-04-09]]
+- [[Game Concepts|Game-Concepts]]
+  - [[Buildings|Buildings]]
+  - [[Characters|Characters]]
+    - [[State Machine|Characters:State-Machine]]
     - Behaviours
-      - [Idle](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Idle)
-      - [Move](https://github.com/cpttrvs/NoGodNoGame/wiki/Characters:Behaviours:Move)
-  - [Objects](https://github.com/cpttrvs/NoGodNoGame/wiki/Objects)
-  - [Player](https://github.com/cpttrvs/NoGodNoGame/wiki/Player)
+      - [[Idle|Characters:Behaviours:Idle]]
+      - [[Move|Characters:Behaviours:Move]]
+  - [[Objects|Objects]]
+  - [[Player|Player]]
   - Setting
-    - [Place](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Place)
-    - [Time](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Time)
+    - [[Place|Setting:Place]]
     - [[Time|Setting:Time]]
