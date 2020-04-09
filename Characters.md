@@ -1,4 +1,5 @@
-The game has a number of characters.
+The game has a number of characters.<br/>
+The characters represent an extended family (and possibly employees) who live in and around the [[setting|Setting:--Place]]
 
 
 
