@@ -14,3 +14,4 @@
   - Setting
     - [Place](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Place)
     - [Time](https://github.com/cpttrvs/NoGodNoGame/wiki/Setting:Time)
+    - [[Time|Setting:Time]]
