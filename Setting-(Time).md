@@ -4,6 +4,7 @@ This can be seen either as a specific time, e.g. 13th century, or more generally
 The game takes place during a limited amount of time, likely a single day.
 <br/>
 <br/>
-Specific or general time?
-Is a single day the same day for every play through, always playing out the same? Or are there multiple potential days?
+Specific or general time?<br/>
+Is a single day the same day for every play through, always playing out the same? <br/>
+Or are there multiple potential days?<br/>
 How does this relate to game-time?
