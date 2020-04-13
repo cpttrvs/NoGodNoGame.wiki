@@ -6,7 +6,7 @@
   - [[Buildings|Buildings]]
   - [[Characters|Characters]]
     - [[State Machine|Characters:State-Machine]]
-    - Behaviours
+    - [[Behaviours|Characters:Behaviours]]
       - [[Idle|Characters:Behaviours:Idle]]
       - [[Move|Characters:Behaviours:Move]]
   - [[Objects|Objects]]
