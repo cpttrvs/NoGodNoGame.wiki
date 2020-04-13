@@ -5,4 +5,5 @@ In idle behaviour, the character will stand still
 
 Questions:
 - rename "Standing" to "Stand" (action based)
-- removing the condition to go in "Standing" as it is the only action for now
+- the condition is actually the variable timer (X seconds)
+- "Idle" is a node selector
