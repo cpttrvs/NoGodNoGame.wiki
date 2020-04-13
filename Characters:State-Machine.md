@@ -7,3 +7,4 @@ Description: the states and their transitions for a character
 
 Questions:
 - define the starting state (colour for example)
+- timer is actually part of the behaviour Idle, not the state machine. Instead, use triggers
