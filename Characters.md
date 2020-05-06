@@ -5,6 +5,7 @@ The characters act on their own.
 The [[player|Player]] has no way of influencing what the characters do.
 
 [[Weeder|Weeder]]
+<br/>
 [[Peeler|Peeler]]
 
 A question?
