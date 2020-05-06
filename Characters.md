@@ -4,6 +4,8 @@ The characters represent an extended family (and possibly employees) who live in
 The characters act on their own.
 The [[player|Player]] has no way of influencing what the characters do.
 
+[[Weeder|Weeder]]
+[[Peeler|Peeler]]
 
 A question?
 <br/>
